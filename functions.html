@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C Language Basics</title>
+  <link rel="stylesheet" href="style_c_site.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1 id="logo">C Prog Site</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#">Topics</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <section class="main-box">
+    <h2 id="heading">C Basic Questions</h2>
+<div class="ques-list">
+
+  <div class="ques-card">
+    <h3>Q1. Write a program to enter 2 numbers from the user, add them and display the answer. Again enter 2 numbers and subtract them and display the answer, again enter 2 numbers and add them, again enter 2 numbers and multiply them, again enter 2 numbers and subtract them, again enter 2 numbers and multiply them, again enter 2 numbers and divide them, again enter 2 numbers and divide them, again enter 2 numbers and add them and display the answer?</h3>
+    <div class="btn-area">
+      <button onclick="showCode('q1code')">Show Code</button>
+      <button onclick="copyCode('q1block')">Copy Code</button>
+    </div>
+  </div>
+
+  <div class="ques-card">
+    <h3>Q2. Write a program to enter 10 numbers from the user, add all the numbers and display the answer?</h3>
+    <div class="btn-area">
+      <button onclick="showCode('q2code')">Show Code</button>
+      <button onclick="copyCode('q2block')">Copy Code</button>
+    </div>
+  </div>
+
+  <div class="ques-card">
+    <h3>Q3. Write a program to return an array from a function?</h3>
+    <div class="btn-area">
+      <button onclick="showCode('q3code')">Show Code</button>
+      <button onclick="copyCode('q3block')">Copy Code</button>
+    </div>
+  </div>
+
+  <div class="ques-card">
+    <h3>Q4. Make the following programs using local and global variables — Factorial, Reverse, Palindrome, Prime Numbers, Armstrong, and Fibonacci?</h3>
+    <div class="btn-area">
+      <button onclick="showCode('q4code')">Show Code</button>
+      <button onclick="copyCode('q4block')">Copy Code</button>
+    </div>
+  </div>
+
+  <div class="ques-card">
+    <h3>Q5. Swap two numbers using Call by Address?</h3>
+    <div class="btn-area">
+      <button onclick="showCode('q5code')">Show Code</button>
+      <button onclick="copyCode('q5block')">Copy Code</button>
+    </div>
+  </div>
+
+  <div class="ques-card">
+    <h3>Q6. Swap two numbers using Call by Function?</h3>
+    <div class="btn-area">
+      <button onclick="showCode('q6code')">Show Code</button>
+      <button onclick="copyCode('q6block')">Copy Code</button>
+    </div>
+  </div>
+
+  <div class="ques-card">
+    <h3>Q7. Make a function to find out the power of a number. Enter the number and power from the user?</h3>
+    <div class="btn-area">
+      <button onclick="showCode('q7code')">Show Code</button>
+      <button onclick="copyCode('q7block')">Copy Code</button>
+    </div>
+  </div>
+
+  <div class="ques-card">
+    <h3>Q8. Make a function to find out the cube of a user-entered number?</h3>
+    <div class="btn-area">
+      <button onclick="showCode('q8code')">Show Code</button>
+      <button onclick="copyCode('q8block')">Copy Code</button>
+    </div>
+  </div>
+
+</div>
+   <!-- c1  -->
+    <div id="q1code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q1code')">CLOSE</span>
+        <pre id="q1block">
+#include &lt;stdio.h&gt;
+int input()
+   {
+int x;
+printf("enter a number:");
+scanf("%d",&x);
+return x;
+}
+float input_float()
+{
+float y;
+printf("enter a number:");
+scanf("%f",&y);
+return y;
+}
+
+int add(int a,int b)
+{ return a+b;
+}
+int sub(int a,int b)
+{ return a-b;
+}
+
+int multiple(int a,int b)
+{ return a*b;
+}
+float divide(float a,float b)
+{
+return a/b;
+}
+
+void main()
+{
+int x,y,result;
+clrscr();
+x=input();
+y=input();
+result=add(x,y);
+output(result);
+
+x=input();
+y=input();
+result=sub(x,y);
+output(result);
+
+x=input();
+y=input();
+result=add(x,y);
+output(result);
+
+
+x=input();
+y=input();
+result= multiple(x,y);
+output(result);
+
+x=input();
+y=input();
+result=sub(x,y);
+output(result);
+
+x=input();
+y=input();
+result=multiple(x,y);
+output(result);
+
+x=input();
+y=input();
+result=divide(x,y);
+output(result);
+
+x=input();
+y=input();
+result=divide(x,y);
+output(result);
+
+x=input();
+y=input();
+result=add(x,y);
+output(result);
+}
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+    <!-- d2  -->
+    <div id="q2code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q2code')">close</span>
+        <pre id="q2block">
+#include &lt;stdio.h&gt;
+int input()
+{
+int n;
+printf("Enter the number");
+scanf("%d",&n);
+return n;
+}
+int add(int a,int b,int c,int d,int e,int f,int g,int h,int i,int j)
+{ return a+b+c+d+e+f+g+h+i+j;
+}
+void output(int res)
+{
+printf("the result is:%d",res);
+}
+void main()
+{
+int x1,x2,x3,x4,x5,x6,x7,x8,x9,x10,result;
+clrscr();
+x1=input();
+x2=input();
+x3=input();
+x4=input();
+x5=input();
+x6=input();
+x7=input();
+x8=input();
+x9=input();
+x10=input();
+result=add(x1,x2,x3,x4,x5,x6,x7,x8,x9,x10);
+output(result);
+}
+        </pre>
+        <p class="output-text">Output: The Sum is 30</p>
+      </div>
+    </div>
+
+    <div id="q3code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q3code')">close</span>
+        <pre id="q3block">
+#include &lt;stdio.h&gt;
+int*getarray()
+{
+int arr[5];
+int i;
+printf("enter 5 numbers:\n");
+for(i=0;i<5;i++)
+{ scanf("%d",&arr[i] );
+}
+return arr;
+}
+void main()
+{
+int *ptr;
+int i;
+clrscr();
+ptr=getarray();
+printf("The array element are:");
+for(i=0;i<5;i++)
+{
+printf("%d",ptr[i]);
+}
+}
+        </pre>
+        <p class="output-text">Output: The Sum is 30</p>
+      </div>
+    </div>
+
+    <div id="q4code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q4code')">close</span>
+        <pre id="q4block">
+#include &lt;stdio.h&gt;
+
+  
+int num;
+void factorial();
+void reverse();
+void palindrome();
+void prime();
+void armstrong();
+void fibonacci();
+
+
+void main()
+{
+printf("Enter a number:");
+scanf("%d",&num);
+factorial();
+reverse();
+palindrome();
+prime();
+armstrong();
+fibonacci();
+clrscr();
+}
+
+void factorial()
+{
+int i,fact=1; //local variables
+for(i=1;i<=num;i++)
+{ fact *=1;}
+printf("\,factorial of%d=%d",num,fact);
+}
+void reverse()
+{
+int n=num,rev=0;
+while(n>0)
+{
+rev=rev*10+n%10;
+n/=10;
+}
+printf("\n%d is not %d=%d",num,rev);
+}
+void palidrome()
+{
+int n=num,rev=0,temp;
+temp=n;
+while(n>0)
+{
+rev=rev*10+n%10;
+n/=10;
+}
+if(temp==rev)
+printf("\n%d is a palidrome number",num);
+else
+printf("\n%d is not a palidrome number",num);
+}
+void prime()
+{
+int i, count=0;
+for(i=1;i<=num;i++)
+{
+if(num%i==0)
+count++;
+}
+if(count==2)printf("\n%d is a prime number", num);
+else
+printf("\n%d is not a prime number",num);}
+void aramstrong()
+{
+int n=num,rem,sum=0;
+while(n>0)
+{
+rem=n%10;
+sum+=rem*rem*rem;
+n/=10;
+}
+if(sum==num)
+printf("\n%d is an armstrong number",num);
+else
+printf("\n%d is not an armstrong number",num);
+}
+void fibonacci()
+{
+int n=num;
+int a=0,b=1,c,i;
+printf("\nFibonacci series up to %d terms:",n);
+for(i=1;i<=n;i++)
+{
+printf("%d",a);
+c=a+b;
+a=b;
+b=c;
+}
+}
+
+
+
+        </pre>
+        <p class="output-text">Output: The Sum is 30</p>
+      </div>
+    </div>
+
+    <div id="q5code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q5code')">close</span>
+        <pre id="q5block">
+#include &lt;stdio.h&gt;
+// Function to swap numbers using call by address
+void swap(int *a, int *b) {
+    int temp;
+    temp = *a;   // Store value of a in temp
+    *a = *b;     // Put value of b into a
+    *b = temp;   // Put temp (old a) into b
+}
+
+void main() {
+    int num1, num2;
+    clrscr();
+
+   printf("Enter two numbers: ");
+    scanf("%d %d", &num1, &num2);
+
+    printf("\nBefore swapping:\n");
+    printf("num1 = %d, num2 = %d\n", num1, num2);
+
+    swap(&num1, &num2);
+
+    printf("\nAfter swapping:\n");
+    printf("num1 = %d, num2 = %d\n", num1, num2);
+
+    //return 0;
+}
+        </pre>
+        <p class="output-text">Output: The Sum is 30</p>
+      </div>
+    </div>
+
+    <div id="q6code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q6code')">close</span>
+        <pre id="q6block">
+#include &lt;stdio.h&gt;
+void swap(int *x,int *y);
+void swap(int *x,int *y)
+{
+int temp;
+temp=*x;
+*x=*y;
+*y=temp;
+}
+int main()
+{
+int num1,num2;
+clrscr();
+printf("Enter a first number:");
+scanf("%d",&num1);
+printf("Enter second number:");
+scanf("%d",&num2);
+printf("before swapping num1=%d,num2=%d\n",num1,num2);
+
+swap(&num1,&num2);
+printf("After swapping: num1=%d,num2=%d\n",num1,num2);
+return 0;
+}
+
+        </pre>
+        <p class="output-text">Output: The Sum is 30</p>
+      </div>
+    </div>
+
+    <div id="q7code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q7code')">close</span>
+        <pre id="q7block">
+#include &lt;stdio.h&gt;
+int power(int base,int exp);
+int power(int base,int exp)
+{
+int i,result=1;
+for(i=1;i<=exp;i++)
+{
+result*=base;
+}
+return result;
+}
+void main()
+{
+int num,p,result;
+clrscr();
+printf("Enter a number:");
+scanf("%d",&num);
+printf("enter power:");
+scanf("%d",&p);
+result=power(num,p);
+printf("%d rasied to the power %d is= %d\n",num,p,result);
+}
+        </pre>
+        <p class="output-text">Output: The Sum is 30</p>
+      </div>
+    </div>
+
+    <div id="q8code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q8code')">close</span>
+        <pre id="q8block">
+#include &lt;stdio.h&gt;
+
+
+
+int cube(int n);
+int cube(int n)
+{
+return n*n*n;
+}
+void main()
+{
+int num,result;
+clrscr();
+printf("Enter the number:");
+scanf("%d",&num);
+result=cube(num);
+printf("cube of %d is =%d\n",num,result);
+}
+        </pre>
+        <p class="output-text">Output: The Sum is 30</p>
+      </div>
+    </div>
+
+
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script >
+function showCode(id) {
+  const box = document.getElementById(id);
+  box.style.opacity = 1;
+  box.style.pointerEvents = "auto"; // make it clickable
+}
+
+function hideCode(id) {
+  const box = document.getElementById(id);
+  box.style.opacity = 0;
+  box.style.pointerEvents = "none"; // disable interaction
+}
+
+function copyCode(blockId){
+  const code = document.getElementById(blockId).innerText;
+  navigator.clipboard.writeText(cde);
+  alert("Code coppied!");
+}
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>C Language Basics</title>
+  <link rel="stylesheet" href="style_c_site.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1 id="logo">C Prog Site</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#">Topics</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <section class="main-box">
+    <h2 id="heading">C Basic Questions</h2>
+
+    <div class="ques-list">
+
+      <div class="ques-card">
+        <h3>Q1. Write a program to show that example of pre-increment ?</h3>
+        <div class="btn-area">
+          <button onclick="showCode('q1code')">Show Code</button>
+          <button onclick="copyCode('q1block')">Copy Code</button>
+          <a href="basics.html">click</a>
+        </div>
+      </div>
+
+      <div class="ques-card">
+        <h3>Q2. Write a program to show that example of post-increment ?</h3>
+        <div class="btn-area">
+          <button onclick="showCode('q2code')">Show Code</button>
+          <button onclick="copyCode('q2block')">Copy Code</button>
+          <a href="basics.html">click</a>
+        </div>
+      </div>
+
+      <div class="ques-card">
+        <h3>Q3.Write a program to show that example of pre-decrement ?</h3>
+        <div class="btn-area">
+          <button onclick="showCode('q3code')">Show Code</button>
+          <button onclick="copyCode('q3block')">Copy Code</button>
+          <a href="basics.html">click</a>
+        </div>
+      </div>
+
+      <div class="ques-card">
+        <h3>Q4.Write a program to show that example of post-decrement ?</h3>
+        <div class="btn-area">
+          <button onclick="showCode('q4code')">Show Code</button>
+          <button onclick="copyCode('q4block')">Copy Code</button>
+          <a href="basics.html">click</a>
+        </div>
+      </div>
+
+      <div class="ques-card">
+        <h3>Q5.Write a program to enter 2 numbers from user add the number and show the answer , again take 2 number from user subtract the number display the answer ,again take 2 number from user multiply the number display the answer and ,again take 2 number from the user divide the number display the answer ,again take 2 number find the remainder and display the answer ?</h3>
+        <div class="btn-area">
+          <button onclick="showCode('q5code')">Show Code</button>
+          <button onclick="copyCode('q5block')">Copy Code</button>
+          <a href="basics.html">click</a>
+        </div>
+      </div>
+
+      <div class="ques-card">
+        <h3>Q6. Write a program to enter a number from the user ,the length of the number is depend on the user ,programmer should print the last digit of number ?</h3>
+        <div class="btn-area">
+          <button onclick="showCode('q6code')">Show Code</button>
+          <button onclick="copyCode('q6block')">Copy Code</button>
+          <a href="basics.html">click</a>
+        </div>
+      </div>
+
+      <div class="ques-card">
+        <h3>Q7.Enter a decimal number from the user (float) and print the right hand side of the decimal point ?</h3>
+        <div class="btn-area">
+          <button onclick="showCode('q7code')">Show Code</button>
+          <button onclick="copyCode('q7block')">Copy Code</button>
+          <a href="basics.html">click</a>
+        </div>
+      </div>
+      
+      <div class="ques-card">
+        <h3>Q8Enter a number from user and find out cube of numbers ?</h3>
+        <div class="btn-area">
+          <button onclick="showCode('q8code')">Show Code</button>
+          <button onclick="copyCode('q8block')">Copy Code</button>
+          <a href="basics.html">click</a>
+        </div>
+      </div>
+      
+            <div class="ques-card">
+              <h3>Q9 Enter float number from user and round of the number ?</h3>
+              <div class="btn-area">
+                <button onclick="showCode('q9code')">Show Code</button>
+                <button onclick="copyCode('q9block')">Copy Code</button>
+                <a href="basics.html">click</a>
+              </div>
+            </div>
+
+      <div class="ques-card">
+        <h3>Q10.Enter a lower case character from user and print it into upper case ?</h3>
+        <div class="btn-area">
+          <button onclick="showCode('q10code')">Show Code</button>
+          <button onclick="copyCode('q10block')">Copy Code</button>
+          <a href="basics.html">click</a>
+        </div>
+      </div>
+
+      <div class="ques-card">
+        <h3>Q11.Enter marks of students and calculate average of student’s marks ?</h3>
+        <div class="btn-area">
+          <button onclick="showCode('q11code')">Show Code</button>
+          <button onclick="copyCode('q11block')">Copy Code</button>
+          <a href="basics.html">click</a>
+        </div>
+      </div>
+
+      <div class="ques-card">
+        <h3>Q12.Calculate simple interest = (P x R x T)/ 100</h3>
+        <div class="btn-area">
+          <button onclick="showCode('q12code')">Show Code</button>
+          <button onclick="copyCode('q12block')">Copy Code</button>
+          <a href="basics.html">click</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- c1  -->
+    <div id="q1code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q1code')">CLOSE</span>
+        <pre id="q1block">
+#include &lt;stdio.h&gt;
+void main()
+{
+    int x=5;
+    int y=++x;
+clrscr();
+printf("THE VALUE OF X: %d\n",x);
+printf("THE VALUE OF Y: %d\n",y);
+
+}
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+    <!-- d2  -->
+    <div id="q2code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q2code')">close</span>
+        <pre id="q2block">
+#include &lt;stdio.h&gt;
+void main()
+{
+    int x=5;
+    int y=x++;
+    clrscr();
+printf("THE VALUE OF X: %d\n",x);
+printf("THE VALUE OF Y: %d\n",y);
+}
+        </pre>
+        <p class="output-text">Output: The Sum is 30</p>
+      </div>
+    </div>
+
+
+
+    <div id="q3code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q3code')">CLOSE</span>
+        <pre id="q3block">
+#include &lt;stdio.h&gt;
+void main()
+{
+    int x=5;
+    int y=--x;
+clrscr();
+printf("THE VALUE OF X: %d\n",x);
+printf("THE VALUE OF Y: %d\n",y);
+}
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+    <div id="q4code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q4code')">CLOSE</span>
+        <pre id="q4block">
+#include &lt;stdio.h&gt;
+void main()
+{
+    int x=5;
+    int y=x--;
+    clrscr();
+printf("THE VALUE OF X: %d\n",x);
+printf("THE VALUE OF Y: %d\n",y);
+}
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+    <div id="q5code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q5code')">CLOSE</span>
+        <pre id="q5block">
+#include &lt;stdio.h&gt;
+
+#include<stdio.h>
+#include<conio.h>
+
+void main()
+{
+    int num1,num2,sum;
+    clrscr();
+printf("Enter first number:");
+scanf("%d",&num1);
+printf("Enter second number:");
+scanf("%d",&num2);
+    sum=num1+num2;   //ADDITION.
+printf("ADDITION %d\n",sum);
+
+printf("Enter first number:");
+scanf("%d",&num1);
+printf("Enter second number:");
+scanf("%d",&num2);
+    sum=num1-num2;   //SUBTRACTION.
+printf("SUBTRACT %d\n",sum);
+
+printf("Enter first number:");
+scanf("%d",&num1);
+printf("Enter second number:");
+scanf("%d",&num2);
+    sum=num1*num2;     //MULTIPLICATION.
+printf("MULTILPLE %d\n",sum);
+printf("Enter first number:");
+scanf("%d",&num1);
+printf("Enter second number:");
+scanf("%d",&num2);
+    sum=num1/num2;      //DIVISION.
+printf("DIVISION %d\n",sum);
+
+printf("Enter first number:");
+scanf("%d",&num1);
+printf("Enter second number:");
+scanf("%d",&num2);
+    sum=num1%num2;       //REMAINDER 
+printf("REMAINDER %d\n",sum);
+}
+
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+
+     <div id="q6code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q6code')">CLOSE</span>
+        <pre id="q6block">
+#include &lt;stdio.h&gt;
+void main()
+{
+    int num;
+    clrscr();
+ printf("enter a number:");
+ scanf("%d",&num);
+ printf("Last Digit : %d\n",num%10);
+}
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+     <div id="q7code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q7code')">CLOSE</span>
+        <pre id="q7block">
+#include &lt;stdio.h&gt;
+void main()
+{
+    float num;
+    int intpart;
+    float fracpart;
+    clrscr();
+printf("Enter a Decimal number:");
+scanf("%d",&num);
+
+intpart=(int)num;
+fracpart=num-intpart;
+int rightside=(int)(fracpart*1000000);
+ while(rightside%10==0&&rightside!=0)
+ rightside/=10;
+ printf("Right-hand side of decimal point :%d\n",rightside);
+}
+
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+     <div id="q8code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q8code')">CLOSE</span>
+        <pre id="q8block">
+#include &lt;stdio.h&gt;
+void main()
+{
+    int num;
+    clrscr();
+printf("Enter a number:");
+scanf("%d",&num);
+      int cube=num*num*num;
+printf("Cube of %d is : %d\n",num,cube);
+}
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+     <div id="q9code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q9code')">CLOSE</span>
+        <pre id="q9block">
+#include &lt;stdio.h&gt;
+void main()
+{
+    double num;
+    clrscr();
+printf("Enter a number:");
+scanf("%lf",&num);
+    double rounded_num= round(num);
+printf("Rounded number: %.0lf\n",rounded_num);
+}
+
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+     <div id="q10code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q10code')">CLOSE</span>
+        <pre id="q10block">
+#include &lt;stdio.h&gt;
+
+void main()
+{
+    char ch;
+    clrscr();
+printf("Enter a lower case character:");
+scanf("%c",&ch);
+        if(ch>='a'&&ch<='z')
+        {
+            printf("Upper case character: %c\n",ch-32);
+        }
+            else
+            printf("Invalid input.Please enter a lowercase character.\n");
+}
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+     <div id="q11code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q11code')">CLOSE</span>
+        <pre id="q11block">
+#include &lt;stdio.h&gt;
+void main()
+{
+    int marks1,marks2,marks3,marks4,marks5,avg;
+    clrscr();
+ printf("enter the marks of first subject:-");
+ scanf("%d",&marks1);
+ printf("enter the marks of second subject:-");
+ scanf("%d",&marks2);
+ printf("enter the marks of third subject:-");
+ scanf("%d",&marks3);
+ printf("enter the marks of fourth subject:-");
+ scanf("%d",&marks4);
+ printf("enter the marks of fifth subject:-");
+ scanf("%d",&marks5);
+        avg=marks1+marks2+marks3+marks4+marks5/500;
+ printf(" the average is :%d",avg);
+}
+   </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+    
+    
+    <div id="q11code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q11code')">CLOSE</span>
+        <pre id="q11block">
+#include &lt;stdio.h&gt;
+
+void main()
+{
+    float p,r,t,intrest;
+    clrscr();
+ printf("Enter the principal rate:");
+ scanf("%f",&p);
+ printf("Enter the rate of intrest:");
+ scanf("%f",&r);
+ printf("Enter the time:");
+ scanf("%f",&t);
+    intrest=p*r*t/100;
+ printf("The simple intrest is: %f\n",intrest);
+}
+
+
+
+
+     </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script >
+function showCode(id) {
+  const box = document.getElementById(id);
+  box.style.opacity = 1;
+  box.style.pointerEvents = "auto"; // make it clickable
+}
+
+function hideCode(id) {
+  const box = document.getElementById(id);
+  box.style.opacity = 0;
+  box.style.pointerEvents = "none"; // disable interaction
+}
+
+function copyCode(blockId){
+  const code = document.getElementById(blockId).innerText;
+  navigator.clipboard.writeText(cde);
+  alert("Code coppied!");
+}
+
+  </script>
+</body>
+</html>

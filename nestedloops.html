@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>C Language Basics</title>
+  <link rel="stylesheet" href="style_c_site.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1 id="logo">C Prog Site</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#">Topics</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <section class="main-box">
+    <h2 id="heading">C Basic Questions</h2>
+<div class="ques-list">
+
+  <div class="ques-card">
+    <h3>Q1. 1. Write a program print the pattern on the screen i.e. ? 11111 11111 11111</h3>
+    <div class="btn-area">
+      <button onclick="showCode('b1code')">Show Code</button>
+      <button onclick="copyCode('b1block')">Copy Code</button>
+    </div>
+  </div>
+
+
+
+    <!-- c1  -->
+    <div id="q1code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q1code')">CLOSE</span>
+        <pre id="q1block">
+#include &lt;stdio.h&gt;
+void main()
+{
+    int i,j;
+    clrscr();
+        for(i=1;i<=5;i++)
+        {
+            printf("1");
+        }
+            printf("\n");
+          for(j=1;j<=10;j++)
+          {
+             printf("1");
+           }
+              printf("\n");
+}
+
+
+</pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+    
+
+
+
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script >
+function showCode(id) {
+  const box = document.getElementById(id);
+  box.style.opacity = 1;
+  box.style.pointerEvents = "auto"; // make it clickable
+}
+
+function hideCode(id) {
+  const box = document.getElementById(id);
+  box.style.opacity = 0;
+  box.style.pointerEvents = "none"; // disable interaction
+}
+
+function copyCode(blockId){
+  const code = document.getElementById(blockId).innerText;
+  navigator.clipboard.writeText(cde);
+  alert("Code coppied!");
+}
+
+  </script>
+</body>
+</html>

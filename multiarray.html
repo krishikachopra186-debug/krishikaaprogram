@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>C Language Basics</title>
+  <link rel="stylesheet" href="style_c_site.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1 id="logo">C Prog Site</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#">Topics</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <section class="main-box">
+    <h2 id="heading">C Basic Questions</h2>
+<div class="ques-list">
+<div class="ques-card">
+  <h3>Q1. Enter the four number from the user and print it into matrix</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q1code')">Show Code</button>
+    <button onclick="copyCode('q1block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q2. Enter the matrix from and transpose them?
+</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q2code')">Show Code</button>
+    <button onclick="copyCode('q2block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q3. enter 2 matrix from the user and add them?</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q3code')">Show Code</button>
+    <button onclick="copyCode('q3block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q4. Enter 2 matrix from user and subtract them?</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q4code')">Show Code</button>
+    <button onclick="copyCode('q4block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q5.Enter 2 matrix from user and multiply them?</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q5code')">Show Code</button>
+    <button onclick="copyCode('q5block')">Copy Code</button>
+  </div>
+</div>
+
+
+</div>
+
+
+
+    <!-- c1  -->
+    <div id="q1code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q1code')">CLOSE</span>
+        <pre id="q1block">
+#include &lt;stdio.h&gt;
+void main()
+{
+  int matrix[2][2],i;
+  clrscr();
+printf("Enter four number seprated by space:\n");
+    for(i=0;i<2;i++)
+    {
+      for(int j=0;j<2;j++)
+      {
+        scanf("%d",&matrix[i][j]);
+      }
+    }
+  printf("\nMatrix is:\n");
+      for(i=0;i<2;i++)
+      {
+        for(int j=0;j<2;j++)
+        {
+           printf("%d\t",matrix[i][j]);
+        }
+            printf("\n");
+      }
+}
+
+        </pre>
+        <p class="output-text">Output: Enter 4 numbers:
+1
+2
+3
+4
+
+Matrix:
+1    2
+3    4</p>
+      </div>
+    </div>
+
+    <div id="q2code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q2code')">CLOSE</span>
+        <pre id="q2block">
+#include &lt;stdio.h&gt;
+
+void main()
+{
+    int a[10][10],transpose[10][10];
+    int r,c,i;
+    clrscr();
+printf("enter number of rows: ");
+scanf("%d",&r);
+printf("Enter number of columns: ");
+scanf("%d",&c);
+
+printf("\nEnter elements of matrix: \n");
+	for(i=0;i<r;i++)
+	{
+	    for(int j=0;j<c;j++)
+	    {
+	     transpose[j][i]=a[i][j];
+	     }
+	  }
+   printf("\n Original matrix:\n");
+   for(i=0;i<r;i++)
+   { 
+   for(int j=0;j<c;j++)
+   { printf("%d\t",a[i][j]);
+   }
+     printf
+     ("\n");
+   }
+printf("Transpose of Matrix:\n");
+for(i=0;i<c;i++)
+{
+ for(int j=0;j<r;j++)
+ {
+   printf("%d\t",transpose[i][j]);
+   }
+     printf("\n");
+  }
+}
+
+        </pre>
+        <p class="output-text">Output: Enter number of rows and columns: 2 2
+Enter elements of matrix:
+1 2
+3 4
+
+Transpose of Matrix:
+1    3
+2    4</p>
+      </div>
+    </div>
+
+    <div id="q3code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q3code')">CLOSE</span>
+        <pre id="q3block">
+#include &lt;stdio.h&gt;
+
+void main()
+{
+int a[10][10],b[10][10],sum[10][10];
+int row,col,i,j;
+clrscr();
+printf("Enter rows and columns: ");
+scanf("%d %d",&row,&col);
+printf("Enter elements of first matrix: \n");
+	for(i=0;i<row;i++)
+	{
+	       for(j=0;j<col;j++)
+	       {
+		printf("First matrix element%d %d:",i+1,j+1);
+		scanf("%d",&a[i][j]);
+		}
+
+	 }printf("Enter elements of second matrix: \n");
+	for(i=0;i<row;i++)
+	{
+	      for(j=0;j<col;j++);
+	      {
+	       printf("second matrix element%d %d:",i + 1,j + 1);
+	       scanf("%d",&b[i][j]);
+	       }
+	 }
+ for(i=0;i<row;i++)
+ {
+      for(j=0;j<col;j++)
+      {
+      sum[i][j]=a[i][j]+b[i][j];
+      }
+  }
+printf("\n Sum of the two matrices: \n");
+  for(i=0;i<row;i++)
+ { for(j=0;j<col;j++)
+      {
+      printf("%d",sum[i][j]);
+      }
+	printf("\n");
+  }
+}
+
+        </pre>
+        <p class="output-text">Output:Enter number of rows and columns: 2 2
+Enter elements of first matrix:
+1 2
+3 4
+Enter elements of second matrix:
+5 6
+7 8
+
+Sum of two matrices:
+6    8
+10   12</p>
+      </div>
+    </div>
+
+    <div id="q4code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q4code')">CLOSE</span>
+        <pre id="q4block">
+#include &lt;stdio.h&gt;
+
+void main()
+{ 
+    int a[10][10],b[10][10],sub[10][10];
+    int i,j,row,col;
+    clrscr();
+printf("Enter rows and columns: ");
+scanf("%d %d",&row,&col);
+printf("Enter elements of first matrix: \n");
+	for(i=0;i<row;i++)
+	{
+	       for(j=0;j<col;j++)
+	       {
+		printf("a[%d][%d]= ",i,j);
+		scanf("%d",&a[i][j]);
+		}
+
+	 }
+printf("Enter elements of second matrix: \n");
+	for(i=0;i<row;i++)
+	{
+	      for(j=0;j<col;j++);
+	      {
+	       printf("b[%d][%d]= ",i,j);
+	       scanf("%d",&b[i][j]);
+	       }	 }
+ for(i=0;i<row;i++)
+  {
+      for(j=0;j<col;j++)
+      {
+      sub[i][j] = a[i][j]-b[i][j];
+      }
+  }
+printf("\n result of the matrix after subtraction: \n");
+  for(i=0;i<row;i++)
+  {
+      for(j=0;j<col;j++)
+      {
+      printf("%d\t",sub[i][j]);
+      }
+	printf("\n");
+  }
+}
+
+   </pre>
+        <p class="output-text">Output: Enter number of rows and columns: 2 2
+Enter elements of first matrix:
+5 6
+7 8
+Enter elements of second matrix:
+1 2
+3 4
+
+Subtraction of two matrices:
+4    4
+4    4</p>
+      </div>
+    </div>
+
+    <div id="q5code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q5code')">CLOSE</span>
+        <pre id="q5block">
+
+void main()
+{ 
+    int a[10][10],b[10][10],mul[10][10];
+    int i,j,row,col;
+    clrscr();
+printf("Enter rows and columns: ");
+scanf("%d %d",&row,&col);
+printf("Enter elements of first matrix: \n");
+	for(i=0;i<row;i++)
+	{
+	       for(j=0;j<col;j++)
+	       {
+		printf("a[%d][%d]= ",i,j);
+		scanf("%d",&a[i][j]);
+		}
+
+	 }
+printf("Enter elements of second matrix: \n");
+	for(i=0;i<row;i++)
+	{
+	      for(j=0;j<col;j++);
+	      {
+	       printf("b[%d][%d]= ",i,j);
+	       scanf("%d",&b[i][j]);
+	       }for(i=0;i<row;i++)
+ {
+      for(j=0;j<col;j++)
+      {
+      mul[i][j] = a[i][j]*b[i][j];
+      }
+  }
+printf("\n result of the matrix after multiplication: \n");
+  for(i=0;i<row;i++)
+ {
+      for(j=0;j<col;j++)
+      {
+      printf("%d\t",sub[i][j]);
+      }
+	printf("\n");
+  }
+}
+
+        </pre>
+        <p class="output-text">Output: Enter rows and columns for first matrix: 2 2
+Enter rows and columns for second matrix: 2 2
+Enter elements of first matrix:
+1 2
+3 4
+Enter elements of second matrix:
+5 6
+7 8
+
+Multiplication of two matrices:
+19    22
+43    50</p>
+      </div>
+    </div>
+
+    
+
+
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+function showCode(id) {
+  const box = document.getElementById(id);
+  box.style.opacity = 1;
+  box.style.pointerEvents = "auto"; // make it clickable
+}
+
+function hideCode(id) {
+  const box = document.getElementById(id);
+  box.style.opacity = 0;
+  box.style.pointerEvents = "none"; // disable interaction
+}
+
+function copyCode(blockId){
+  const code = document.getElementById(blockId).innerText;
+  navigator.clipboard.writeText(code); // use correct variable
+  alert("Code copied!");
+}
+</script>
+
+</body>
+</html>

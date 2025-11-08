@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>C Language Basics</title>
+  <link rel="stylesheet" href="style_c_site.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1 id="logo">C Program Site</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#">Topics</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <section class="main-box">
+    <h2 id="heading">C Basic Questions</h2>
+<div class="ques-list">
+
+<div class="ques-card">
+  <h3>Q1. Write a program to print the message: Today I made my first C Program.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q1code')">Show Code</button>
+    <button onclick="copyCode('q1block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q2. Write a program to read a character from the keyboard and display it on the screen.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q2code')">Show Code</button>
+    <button onclick="copyCode('q2block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q3. Write a program to read only 4 characters from the keyboard and display it on the screen in a separate line.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q3code')">Show Code</button>
+    <button onclick="copyCode('q3block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q4. Write a program to print your name at center of the first line.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q4code')">Show Code</button>
+    <button onclick="copyCode('q4block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q5. Write a program to store single quote and print that variable to show single quote on output screen.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q5code')">Show Code</button>
+    <button onclick="copyCode('q5block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q6. Write a program for printing your name on output screen but your name should blink 5 times.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q6code')">Show Code</button>
+    <button onclick="copyCode('q6block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q7. Write a program to print your name at center of the first line.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q7code')">Show Code</button>
+    <button onclick="copyCode('q7block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q8. Write the program to display this output?<br>
+  #include&lt;stdio.h&gt;<br>
+  #include&lt;conio.h&gt;<br>
+  #include&lt;dos.h&gt;<br>
+  void main()<br>
+  {<br>
+  clrscr();<br>
+  printf("hello, welcome to c");<br>
+  delay(5000);<br>
+  }</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q8code')">Show Code</button>
+    <button onclick="copyCode('q8block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q9. Write a program to print your name at the center of the page.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q9code')">Show Code</button>
+    <button onclick="copyCode('q9block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q10. Write a program to store single quote and print that variable to show single quote on output screen.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q10code')">Show Code</button>
+    <button onclick="copyCode('q10block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q11. Write a program for printing your name on output screen but your name should blink 5 times.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q11code')">Show Code</button>
+    <button onclick="copyCode('q11block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q12. Enter password display like ******.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q12code')">Show Code</button>
+    <button onclick="copyCode('q12block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q13. Enter two characters from user and print ASCII value.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q13code')">Show Code</button>
+    <button onclick="copyCode('q13block')">Copy Code</button>
+  </div>
+</div>
+
+<div class="ques-card">
+  <h3>Q14. Print all ASCII characters from 0 to 127.</h3>
+  <div class="btn-area">
+    <button onclick="showCode('q14code')">Show Code</button>
+    <button onclick="copyCode('q14block')">Copy Code</button>
+  </div>
+</div>
+
+  
+</div>
+   <!-- c1  -->
+    <div id="q1code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q1code')">CLOSE</span>
+        <pre id="q1block">
+#include &lt;stdio.h&gt;
+int main(){
+   // print messege on screen
+   printf("Hello World");
+   return 0;
+}
+        </pre>
+        <p class="output-text">Output: Hello World</p>
+      </div>
+    </div>
+
+    <!-- d2  -->
+    <div id="q2code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q2code')">close</span>
+        <pre id="q2block">
+#include &lt;stdio.h&gt;
+int main(){
+  char ch;
+	clrscr();
+	printf("enter a character:");
+	scanf("%c",&ch);
+	printf("print the character:%c",ch) ;
+}
+        </pre>
+        <p class="output-text">Output: enter a character:A
+          print the character:A
+        
+        
+        </p>
+      </div>
+    </div>
+
+
+
+
+    <div id="q3code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q3code')">close</span>
+        <pre id="q3block">
+#include &lt;stdio.h&gt;
+int main(){
+  char ch1,ch2,ch3,ch4;
+clrscr();
+printf("enter four character:");
+scanf("%c %c %c %c",&ch1,&ch2,&ch3,&ch4);
+printf("%c\n",ch1);
+printf("%c\n",ch2);
+printf("%c\n",ch3);
+printf("%c\n",ch4);
+}
+        </pre>
+        <p class="output-text">Output: Enter 4 characters:A B C D  
+A 
+B 
+C 
+D
+
+
+        </p>
+      </div>
+    </div>
+
+    <div id="q4code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q4code')">close</span>
+        <pre id="q4block">
+#include &lt;stdio.h&gt;
+int main(){
+  clrscr();
+printf("\t\t\t\t");
+printf("krishika");
+}
+        </pre>
+        <p class="output-text">Output: krishika</p>
+      </div>
+    </div>
+
+    <div id="q5code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q5code')">close</span>
+        <pre id="q5block">
+#include &lt;stdio.h&gt;
+int main(){
+  printf("the character is: '\'",);
+}
+        </pre>
+        <p class="output-text">Output: the character is: '\'</p>
+      </div>
+    </div>
+
+    <div id="q6code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q6code')">close</span>
+        <pre id="q6block">
+#include &lt;stdio.h&gt;
+int main(){
+int i;
+   clrscr();
+     for(i=0;i<5;i++)
+     {
+       printf("krishika");
+        delay(500);
+        clrscr();
+       delay(500);
+     }
+}
+        </pre>
+        <p class="output-text">Output:Blinking name 5 times </p>
+      </div>
+    </div>
+
+    <div id="q7code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q7code')">close</span>
+        <pre id="q7block">
+#include &lt;stdio.h&gt;
+int main(){
+  clrscr();
+   printf("hello welcome to C");
+   delay(5000);}
+        </pre>
+        <p class="output-text">Output:hello welcome to c(for 5 seconds) </p>
+      </div>
+    </div>
+
+    <div id="q8code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q8code')">close</span>
+        <pre id="q8block">
+#include &lt;stdio.h&gt;
+int main(){
+
+
+ 
+}
+        </pre>
+        <p class="output-text">Output: </p>
+      </div>
+    </div>
+
+    <div id="q9code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q9code')">close</span>
+        <pre id="q9block">
+#include &lt;stdio.h&gt;
+int main(){
+  
+	int i;
+  clrscr();
+   for(i=0;i<1;i++)
+   {
+     printf("\n\n\n\n\n\n\n\n\n\n");
+    printf("                                                     ");
+    printf("krishika");
+    }
+}
+        </pre>
+        <p class="output-text">Output: centered name on full screen</p>
+      </div>
+    </div>
+    <div id="q10code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q10code')">close</span>
+        <pre id="q10block">
+#include &lt;stdio.h&gt;
+int main(){
+printf("the character is:'\'");
+}
+        </pre>
+        <p class="output-text">Output: the character is:'\'</p>
+      </div>
+    </div>
+
+    <div id="q11code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q11code')">close</span>
+        <pre id="q11block">
+#include &lt;stdio.h&gt;
+int main(){
+  int i;
+  clrscr();
+    for(i=0;i<5;i++)  
+    {
+       printf("krishika");
+       delay(500);
+       clrscr();
+       delay(500);
+    }
+}
+        </pre>
+        <p class="output-text">Output:Blinking name 5 times </p>
+      </div>
+    </div>
+
+    <div id="q12code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q12code')">close</span>
+        <pre id="q12block">
+#include &lt;stdio.h&gt;
+int main(){
+  char password[50];
+int i=0;
+char ch;
+clrscr();
+printf("enter password");
+while(1)
+{
+ch=getch();
+if(ch==13)
+{
+password[i]='\0';
+break;
+}
+else if(ch==0)
+{
+if(i>0)
+{
+i--;
+printf("\b \b");
+}
+}
+else
+{
+password[i++]=ch;
+printf("*");
+}
+}
+printf("your password is:%s\n",password);
+}
+
+
+        </pre>
+        <p class="output-text">Output: Enter password:******</p>
+      </div>
+    </div>
+
+    <div id="q13code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q13code')">close</span>
+        <pre id="q13block">
+#include &lt;stdio.h&gt;
+int main(){
+   char ch,ch2;
+   clrscr();
+    printf("enter any two character :");
+    scanf("%c %c",&ch,&ch2);
+    printf("%d %d",ch,ch2);
+}
+        </pre>
+        <p class="output-text">Output:Enter any two characters: A B 
+          ASCII of A:65 
+        </p>
+      </div>
+    </div>
+
+    <div id="q14code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q14code')">close</span>
+        <pre id="q14block">
+#include &lt;stdio.h&gt;
+int main(){
+  int i;
+   printf("ASCII table (0 to 127)\n") ;
+   for(i=0;i<128;i++)
+   {
+      if(i<32||i==127)
+       printf("%3d\t non-printable\n",i);
+        else
+        printf("%3d\t%c\n",i,i);
+    }
+}
+        </pre>
+        <p class="output-text">Output:ASCII 0 = 
+ASCII 1 = ☺
+...
+ASCII 127 = ⌂</p>
+      </div>
+    </div>
+
+    
+   
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script >
+function showCode(id) {
+  const box = document.getElementById(id);
+  box.style.opacity = 1;
+  box.style.pointerEvents = "auto"; // make it clickable
+}
+
+function hideCode(id) {
+  const box = document.getElementById(id);
+  box.style.opacity = 0;
+  box.style.pointerEvents = "none"; // disable interaction
+}
+
+function copyCode(blockId){
+  const code = document.getElementById(blockId).innerText;
+  navigator.clipboard.writeText(cde);
+  alert("Code coppied!");
+}
+
+  </script>
+</body>
+</html>

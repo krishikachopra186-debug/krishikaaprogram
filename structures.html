@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>C Language Basics</title>
+  <link rel="stylesheet" href="style_c_site.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1 id="logo">C Prog Site</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#">Topics</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <section class="main-box">
+    <h2 id="heading">C Basic Questions</h2>
+<div class="ques-list">
+
+  <div class="ques-card">
+    <h3>Q1.Create structure of employee which there is emp.ID, name, designation of 50 employees from user, print details in tabular form ?</h3>
+    <div class="btn-area">
+      <button onclick="showCode('q1code')">Show Code</button>
+      <button onclick="copyCode('q1block')">Copy Code</button>
+    </div>
+  </div>
+
+
+  <div class="ques-card">
+    <h3>Q2. Create structure of employee which there is emp.ID, name, designation of 50 employees from user and print only name of the employee ?</h3>
+    <div class="btn-area">
+      <button onclick="showCode('q1code')">Show Code</button>
+      <button onclick="copyCode('q1block')">Copy Code</button>
+    </div>
+  </div>
+
+
+  <div class="ques-card">
+    <h3>Q3. Create structure of employee which there is emp.ID, name, designation of 50 employees from user and print name character with emp.ID in tabular form ?</h3>
+    <div class="btn-area">
+      <button onclick="showCode('q1code')">Show Code</button>
+      <button onclick="copyCode('q1block')">Copy Code</button>
+    </div>
+  </div>
+
+
+  <div class="ques-card">
+    <h3>Q4. Enter student details like roll name, fee, DOB and print all the detail by ascending order of roll number ?</h3>
+    <div class="btn-area">
+      <button onclick="showCode('q1code')">Show Code</button>
+      <button onclick="copyCode('q1block')">Copy Code</button>
+    </div>
+  </div>
+
+
+
+    <!-- c1  -->
+    <div id="q1code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q1code')">CLOSE</span>
+        <pre id="q1block">
+#include &lt;stdio.h&gt;
+struct employee
+{
+    int id;
+    char name[50];
+    char designation[50];
+};
+void main()
+{
+struct employee emp[50];
+int i,n;
+clrscr();
+printf("Enter number of employees(max 50): ");
+scanf("%d",&n);
+	 if(n>50)
+	 {
+	  printf("You can only enter up to 50 emplyees.\n");
+	  }
+	    for(i=0;i<n;i++);
+	    {
+	    printf("Enter details of emplo yees %d: \n",i+1);
+        printf("Enter employee id: ");
+	    scanf("%d",&emp[i].id);
+	    printf("Enter employee name: ");
+	    scanf("%d",&emp[i].name);
+	    printf("Enter employee designation: ");
+	    scanf("%d",&emp[i].designation);
+	    }
+printf("\n---------------------------------------------------------\n");
+printf("%-10s %-20s %-20s\n","emp.ID","Name","Designation");
+printf("-----------------------------------------------------------");
+for(i=0;i<n;i++)
+{
+printf("%-10d %-20s %-20s\n",emp[i].id,emp[i].name,emp[i].designation);
+}
+printf("------------------------------------------------------------\n");
+}
+
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+
+
+    <div id="q2code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q2code')">CLOSE</span>
+        <pre id="q2block">
+#include &lt;stdio.h&gt;
+
+struct employee
+{
+    int id;
+    char name[50];
+    char designation[50];
+};
+void main()
+{
+struct employee emp[50];
+int i,n;
+clrscr();
+printf("Enter number of employees(max 50): ");
+scanf("%d",&n);
+	 if(n>50)
+	 {
+	  printf("You can only enter up to 50 emplyees.\n");
+	  }
+	    for(i=0;i<n;i++);
+	    {
+	    printf("Enter details of employees %d: \n",i+1);
+	    printf("Enter employee ID: ");
+	    scanf("%d",&emp[i].id);
+	    printf("Enter employee name: ");
+	    scanf("%d",&emp[i].name);
+	    printf("Enter employee designation: ");
+	    scanf("%d",&emp[i].designation);
+	    }
+printf("\nList of employees names:\n");
+printf("----------------------------------------------------\n");
+for(i=0;i<n;i++)
+{
+printf("%d.%s\n",i+1,emp[i].name);
+}
+}
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+    <div id="q3code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q3code')">CLOSE</span>
+        <pre id="q3block">
+#include &lt;stdio.h&gt;
+struct employee
+{
+int id;
+char name[50];
+char designation[50];
+};
+void main()
+{
+	struct employee emp[50];
+	int i,j,n;
+	clrscr();
+printf("Enter number of employess(max 50): ");
+scanf("%d",&n);
+getchar();
+	for(i=0;i<n;i++)
+	{
+	printf("Enter details of employee %d:\n",i+1);
+	printf("Enter employee ID: ");
+	scanf("%d",&emp[i].id);
+	getchar();
+	printf("Enter employee name: ");
+	gets(emp[i].name);
+	printf("Enter employee designation: ");
+	scanf("%d",&emp[i].designation);
+	}
+printf("\nEmp.Id\tName(character by character)\n");
+printf("------------------------------------------------\n");
+for(i=0;i<n;i++)
+{
+printf("%d\t",emp[i].id);
+for(j=0;emp[i].name[j]!='\0';j++)
+{
+printf("%c",emp[i].name[j]);
+}
+printf("\n");
+}
+}
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+    <div id="q4code" class="code-box">
+      <div class="inner-code">
+        <span class="close" onclick="hideCode('q4code')">CLOSE</span>
+        <pre id="q4block">
+#include &lt;stdio.h&gt;
+struct student
+{
+	int roll;
+	char name[50];
+	int fee;
+	char dob[15];
+} ;
+void main()
+{
+struct student s[100],temp;
+int n,i,j;
+clrscr();
+printf("Enter number of students: ");
+scanf("%d",&n);
+
+     for(i=0;i<n;i++)
+     {
+      printf("\nEnter details of student %d:\n",i+1) ;
+      printf("Roll Number: ");
+      scanf("%d",&s[i].roll);
+      printf("Name: ");
+      scanf("%s",s[i].name);
+      printf("Fee: ");
+      scanf("%d",&s[i].fee);
+      printf("Date of birth(DD/MM/YYYY): ");
+      scanf("%s",s[i].dob);
+     }
+
+for(i=0;i<n;i++)
+{
+ for(j=i+1;j<n;j++)
+ {
+  if(s[i].roll>s[j].roll)
+  {
+   temp=s[i];
+   s[i]=s[j];
+   s[j]=temp;
+   }
+  }
+}
+printf("\n Students details in Ascending order of roll number: \n");
+printf("-------------------------------------------------------------------\n");
+printf("Roll\tName\t\tFee\t\tDOB\n");
+printf("------------------------------------------------------------------\n");
+  for(i=0;i<n;i++)
+  {
+   printf("%d\t%-10s\t%.2d\t%s\n",s[i].roll,s[i].name,s[i].fee,s[i].dob);
+   }
+
+}
+
+        </pre>
+        <p class="output-text">Output: Helo World</p>
+      </div>
+    </div>
+
+    
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script >
+function showCode(id) {
+  const box = document.getElementById(id);
+  box.style.opacity = 1;
+  box.style.pointerEvents = "auto"; // make it clickable
+}
+
+function hideCode(id) {
+  const box = document.getElementById(id);
+  box.style.opacity = 0;
+  box.style.pointerEvents = "none"; // disable interaction
+}
+
+function copyCode(blockId){
+  const code = document.getElementById(blockId).innerText;
+  navigator.clipboard.writeText(cde);
+  alert("Code coppied!");
+}
+
+  </script>
+</body>
+</html>
